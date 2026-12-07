@@ -1,0 +1,82 @@
+@import "colors.rasi"
+
+* {
+    font: "JetBrainsMono Nerd Font 10";
+    background-color: transparent;
+    text-color: @fg;
+    margin: 0;
+    padding: 0;
+}
+
+window {
+    width: 860px;
+    background-color: @bg;
+    border: 2px solid;
+    border-color: @brd;
+    border-radius: 16px;
+    padding: 16px;
+}
+
+mainbox {
+    spacing: 12px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border: 1px solid;
+    border-color: @brd-dim;
+    border-radius: 10px;
+    padding: 10px 14px;
+    spacing: 10px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+    font: "JetBrainsMono Nerd Font Bold 11";
+}
+
+entry {
+    placeholder: "Tema ara...";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    columns: 3;
+    lines: 3;
+    flow: horizontal;
+    fixed-height: true;
+    fixed-columns: true;
+    spacing: 10px;
+    scrollbar: false;
+}
+
+element {
+    orientation: vertical;
+    padding: 10px;
+    spacing: 8px;
+    border-radius: 12px;
+    background-color: @bg-alt;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: @bg-alt;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @accent;
+    text-color: @on-accent;
+}
+
+element-icon {
+    size: 200px;
+    horizontal-align: 0.5;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    text-color: inherit;
+}

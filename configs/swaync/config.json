@@ -1,0 +1,187 @@
+{
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+  "positionX": "right",
+  "positionY": "top",
+  "control-center-positionX": "right",
+  "control-center-positionY": "top",
+  "control-center-margin-top": 10,
+  "control-center-margin-bottom": 10,
+  "control-center-margin-right": 10,
+  "control-center-margin-left": 10,
+  "control-center-width": 460,
+  "control-center-height": -1,
+  "fit-to-screen": false,
+  "layer-shell-cover-screen": true,
+  "layer-shell": true,
+  "layer": "overlay",
+  "control-center-layer": "overlay",
+  "cssPriority": "user",
+  "notification-body-image-height": 120,
+  "notification-body-image-width": 220,
+  "notification-inline-replies": true,
+  "timeout": 8,
+  "timeout-low": 4,
+  "timeout-critical": 0,
+  "notification-window-width": 420,
+  "keyboard-shortcuts": true,
+  "image-visibility": "always",
+  "transition-time": 200,
+  "hide-on-clear": false,
+  "hide-on-action": true,
+  "script-fail-notify": false,
+  "widgets": [
+    "label",
+    "buttons-grid",
+    "volume",
+    "slider#parlaklik",
+    "slider#saydamlik",
+    "mpris",
+    "dnd",
+    "inhibitors",
+    "title",
+    "notifications"
+  ],
+  "widget-config": {
+    "label": {
+      "max-lines": 1,
+      "text": "󰕮  Kontrol Merkezi"
+    },
+    "notifications": {
+      "vexpand": false
+    },
+    "inhibitors": {
+      "text": "Aktif Engelleyiciler",
+      "button-text": "Temizle",
+      "clear-all-button": true
+    },
+    "title": {
+      "text": "Bildirimler",
+      "clear-all-button": true,
+      "button-text": "󰃢  Temizle"
+    },
+    "dnd": {
+      "text": "󰂛  Rahatsız Etme"
+    },
+    "volume": {
+      "label": "󰕾",
+      "show-per-app": true,
+      "show-per-app-icon": true,
+      "show-per-app-label": true
+    },
+    "mpris": {
+      "loop-carousel": true,
+      "blacklist": [
+        "playerctl"
+      ],
+      "show-album-art": "when-available"
+    },
+    "buttons-grid": {
+      "actions": [
+        {
+          "label": "󰤨  Wi-Fi",
+          "type": "toggle",
+          "active": true,
+          "command": "bash -c '[[ $SWAYNC_TOGGLE_STATE == true ]] && nmcli radio wifi on || nmcli radio wifi off'",
+          "update-command": "bash -c 'nmcli radio wifi | grep -q enabled && echo true || echo false'"
+        },
+        {
+          "label": "󰂯  Bluetooth",
+          "type": "toggle",
+          "active": false,
+          "command": "bash -c '[[ $SWAYNC_TOGGLE_STATE == true ]] && rfkill unblock bluetooth || rfkill block bluetooth'",
+          "update-command": "bash -c 'rfkill list bluetooth | grep -q \"Soft blocked: no\" && echo true || echo false'"
+        },
+        {
+          "label": "󰃠  Gece",
+          "type": "toggle",
+          "active": false,
+          "command": "/home/hacker_su/.config/hypr/hypr-tools gece toggle",
+          "update-command": "bash -c 'v=$(cat ~/.cache/gece-isigi-pct 2>/dev/null || echo 40); [ \"$v\" -gt 0 ] && echo true || echo false'"
+        },
+        {
+          "label": "󰔎  Saydam",
+          "type": "toggle",
+          "active": true,
+          "command": "/home/hacker_su/.config/hypr/hypr-tools saydamlik toggle",
+          "update-command": "bash -c 'v=$(cat ~/.cache/saydamlik-op 2>/dev/null || echo 0.95); [ \"$v\" != \"1.00\" ] && [ \"$v\" != \"1.0\" ] && echo true || echo false'"
+        },
+        {
+          "label": "󰏘  Tema",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools tema-menu &'"
+        },
+        {
+          "label": "󰃟  Parlaklık",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools parlaklik menu &'"
+        },
+        {
+          "label": "󰄀  Ekran",
+          "command": "bash -c 'swaync-client -cp; sleep 0.2; /home/hacker_su/.config/hypr/hypr-tools ss &'"
+        },
+        {
+          "label": "󰍉  OCR",
+          "command": "bash -c 'swaync-client -cp; sleep 0.2; /home/hacker_su/.config/hypr/hypr-tools ocr &'"
+        },
+        {
+          "label": "󰐲  QR Oku",
+          "command": "bash -c 'swaync-client -cp; sleep 0.2; /home/hacker_su/.config/hypr/hypr-tools qr &'"
+        },
+        {
+          "label": "󰃬  Hesap",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools hesap &'"
+        },
+        {
+          "label": "󰔟  Sayaç",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools timer &'"
+        },
+        {
+          "label": "󰛳  Ağ/IP",
+          "command": "/home/hacker_su/.config/hypr/hypr-tools net"
+        },
+        {
+          "label": "󰖟  Web Ara",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools web &'"
+        },
+        {
+          "label": "󰌌  Kısayollar",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools kisayollar &'"
+        },
+        {
+          "label": "󰍃  Kilitle",
+          "command": "bash -c 'swaync-client -cp; hyprlock &'"
+        },
+        {
+          "label": "󰜉  Yeniden",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools power reboot &'"
+        },
+        {
+          "label": "󰐥  Kapat",
+          "command": "bash -c 'swaync-client -cp; /home/hacker_su/.config/hypr/hypr-tools power poweroff &'"
+        }
+      ]
+    },
+    "slider#parlaklik": {
+      "label": "󰃟",
+      "min": 20,
+      "max": 150,
+      "min_limit": 20,
+      "max_limit": 150,
+      "cmd_getter": "cat /home/hacker_su/.cache/parlaklik-pct 2>/dev/null || echo 100",
+      "cmd_setter": "/home/hacker_su/.config/hypr/hypr-tools parlaklik set $value"
+    },
+    "slider#saydamlik": {
+      "label": "󰔎",
+      "min": 50,
+      "max": 100,
+      "min_limit": 50,
+      "max_limit": 100,
+      "cmd_getter": "awk '{printf \"%d\", $1*100}' /home/hacker_su/.cache/saydamlik-op 2>/dev/null || echo 95",
+      "cmd_setter": "/home/hacker_su/.config/hypr/hypr-tools saydamlik set $value"
+    }
+  },
+  "scripts": {
+    "notif-sound": {
+      "exec": "pw-play /usr/share/sounds/freedesktop/stereo/message-new-instant.oga",
+      "app-name": ".*"
+    }
+  }
+}

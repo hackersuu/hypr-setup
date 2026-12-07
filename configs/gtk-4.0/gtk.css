@@ -1,0 +1,135 @@
+@define-color accent_color #93cdf6;
+@define-color accent_bg_color #93cdf6;
+@define-color accent_fg_color #00344c;
+@define-color destructive_color #ffb4ab;
+@define-color destructive_bg_color #93000a;
+@define-color destructive_fg_color #ffdad6;
+@define-color success_color #cdc0e9;
+@define-color warning_color #b6c9d8;
+@define-color error_color #ffb4ab;
+@define-color window_bg_color #101417;
+@define-color window_fg_color #dfe3e7;
+@define-color view_bg_color #181c20;
+@define-color view_fg_color #dfe3e7;
+@define-color headerbar_bg_color #1c2024;
+@define-color headerbar_fg_color #dfe3e7;
+@define-color headerbar_border_color #41484d;
+@define-color headerbar_backdrop_color #101417;
+@define-color headerbar_shade_color rgba(0, 0, 0, 0.36);
+@define-color card_bg_color #1c2024;
+@define-color card_fg_color #dfe3e7;
+@define-color card_shade_color rgba(0, 0, 0, 0.36);
+@define-color dialog_bg_color #262a2e;
+@define-color dialog_fg_color #dfe3e7;
+@define-color popover_bg_color #262a2e;
+@define-color popover_fg_color #dfe3e7;
+@define-color sidebar_bg_color #181c20;
+@define-color sidebar_fg_color #dfe3e7;
+@define-color sidebar_backdrop_color #101417;
+@define-color sidebar_shade_color rgba(0, 0, 0, 0.25);
+
+/* Pure GTK4 apps (e.g. pavucontrol) */
+window,
+window.background,
+dialog,
+messagedialog {
+    background-color: #101417;
+    color: #dfe3e7;
+}
+
+headerbar,
+.titlebar {
+    background-color: #1c2024;
+    background-image: none;
+    color: #dfe3e7;
+    border-color: #41484d;
+}
+
+notebook > header,
+notebook > header > tabs > tab {
+    background-color: #1c2024;
+    color: #c1c7ce;
+    border-color: #41484d;
+}
+
+notebook > header > tabs > tab:checked {
+    color: #93cdf6;
+    box-shadow: inset 0 -2px #93cdf6;
+}
+
+notebook > stack,
+scrolledwindow,
+viewport,
+list,
+listview {
+    background-color: #101417;
+    color: #dfe3e7;
+}
+
+frame > border,
+.card {
+    background-color: #181c20;
+    border-color: #41484d;
+}
+
+button,
+dropdown > button,
+menubutton > button {
+    background-color: #262a2e;
+    background-image: none;
+    color: #dfe3e7;
+    border-color: #41484d;
+}
+
+button:hover,
+dropdown > button:hover {
+    background-color: #004c6c;
+    color: #c7e7ff;
+}
+
+button:checked,
+togglebutton:checked,
+button.suggested-action {
+    background-color: #93cdf6;
+    color: #00344c;
+}
+
+entry,
+text {
+    background-color: #1c2024;
+    color: #dfe3e7;
+    border-color: #41484d;
+}
+
+popover > contents,
+popover.menu > contents {
+    background-color: #262a2e;
+    color: #dfe3e7;
+    border-color: #41484d;
+}
+
+modelbutton:hover,
+row:selected,
+listview > row:selected {
+    background-color: #93cdf6;
+    color: #00344c;
+}
+
+scale > trough,
+progressbar > trough {
+    background-color: #313539;
+}
+
+scale > trough > highlight,
+progressbar > trough > progress,
+switch:checked,
+checkbutton > check:checked,
+radiobutton > radio:checked {
+    background-color: #93cdf6;
+    color: #00344c;
+}
+
+scale > trough > slider {
+    background-color: #93cdf6;
+    border-color: #00344c;
+}

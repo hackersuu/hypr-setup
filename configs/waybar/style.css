@@ -1,0 +1,78 @@
+@import "renk.css";
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans";
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#clock,
+#cpu,
+#memory,
+#custom-gpu,
+#custom-vram,
+#network,
+#pulseaudio,
+#tray,
+#custom-panel,
+#custom-power {
+    background: @bg;
+    color: @fg;
+    padding: 0 14px;
+    border-radius: 8px;
+    border: 1px solid @brd;
+}
+
+#clock {
+    color: @fg2;
+}
+
+#pulseaudio.muted {
+    color: @dim;
+}
+
+#custom-panel:hover,
+#custom-power:hover {
+    background: @fg;
+    color: @bg;
+}
+
+tooltip {
+    background: @bg;
+    color: @fg;
+    border-radius: 8px;
+    border: 1px solid @brd;
+}
+
+tooltip label {
+    color: @fg;
+}
+#cpu.p10, #memory.p10, #custom-gpu.p10, #custom-vram.p10 { background: linear-gradient(to right, @fill 10%, @bg 10%); }
+#cpu.p20, #memory.p20, #custom-gpu.p20, #custom-vram.p20 { background: linear-gradient(to right, @fill 20%, @bg 20%); }
+#cpu.p30, #memory.p30, #custom-gpu.p30, #custom-vram.p30 { background: linear-gradient(to right, @fill 30%, @bg 30%); }
+#cpu.p40, #memory.p40, #custom-gpu.p40, #custom-vram.p40 { background: linear-gradient(to right, @fill 40%, @bg 40%); }
+#cpu.p50, #memory.p50, #custom-gpu.p50, #custom-vram.p50 { background: linear-gradient(to right, @fill 50%, @bg 50%); }
+#cpu.p60, #memory.p60, #custom-gpu.p60, #custom-vram.p60 { background: linear-gradient(to right, @fill 60%, @bg 60%); }
+#cpu.p70, #memory.p70, #custom-gpu.p70, #custom-vram.p70 { background: linear-gradient(to right, @fill 70%, @bg 70%); }
+#cpu.p80, #memory.p80, #custom-gpu.p80, #custom-vram.p80 { background: linear-gradient(to right, @fill 80%, @bg 80%); }
+#cpu.p90, #memory.p90, #custom-gpu.p90, #custom-vram.p90 { background: linear-gradient(to right, @fill 90%, @bg 90%); }
+#cpu.p100, #memory.p100, #custom-gpu.p100, #custom-vram.p100 { background: linear-gradient(to right, @fill 100%, @bg 100%); }
+#cpuram, #gpuvram { background: @bg2; border: 1px solid @brd; border-radius: 8px; padding: 2px; }
+#cpuram #cpu, #cpuram #memory, #gpuvram #custom-gpu, #gpuvram #custom-vram { margin: 0 2px; border: none; border-radius: 6px; }
+#cpuram #cpu, #cpuram #memory, #gpuvram #custom-gpu, #gpuvram #custom-vram { margin: 0 2px; border: none; border-radius: 6px; }
+#pulseaudio.p10 { background: linear-gradient(to right, @fill 10%, @bg 10%); }
+#pulseaudio.p20 { background: linear-gradient(to right, @fill 20%, @bg 20%); }
+#pulseaudio.p30 { background: linear-gradient(to right, @fill 30%, @bg 30%); }
+#pulseaudio.p40 { background: linear-gradient(to right, @fill 40%, @bg 40%); }
+#pulseaudio.p50 { background: linear-gradient(to right, @fill 50%, @bg 50%); }
+#pulseaudio.p60 { background: linear-gradient(to right, @fill 60%, @bg 60%); }
+#pulseaudio.p70 { background: linear-gradient(to right, @fill 70%, @bg 70%); }
+#pulseaudio.p80 { background: linear-gradient(to right, @fill 80%, @bg 80%); }
+#pulseaudio.p90 { background: linear-gradient(to right, @fill 90%, @bg 90%); }
+#pulseaudio.p100 { background: linear-gradient(to right, @fill 100%, @bg 100%); }

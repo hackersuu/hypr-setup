@@ -1,0 +1,11 @@
+* {
+    bg:          rgba(16, 20, 23, 0.88);
+    bg-alt:      #1c2024;
+    bg-high:     #262a2e;
+    fg:          #dfe3e7;
+    fg-dim:      #c1c7ce;
+    accent:      #93cdf6;
+    on-accent:   #00344c;
+    brd:         #93cdf6;
+    brd-dim:     #41484d;
+}

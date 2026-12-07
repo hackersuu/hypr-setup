@@ -1,0 +1,297 @@
+@import "./colors.css";
+
+* {
+    all: unset;
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+    font-size: 13px;
+    transition: 180ms ease;
+}
+
+.control-center {
+    background-color: @darkOP;
+    border: 2px solid @lightOP;
+    border-radius: 26px;
+    padding: 16px;
+    color: @light;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+/* Header label */
+.widget-label > label {
+    font-size: 15px;
+    font-weight: bold;
+    color: @purple;
+    margin: 2px 6px 10px 6px;
+}
+
+/* Android 3-column Quick Settings tiles */
+.widget-buttons-grid {
+    background-color: @darkOP2;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 22px;
+    border: 1px solid alpha(@light, 0.08);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild {
+    min-width: 126px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    margin: 4px;
+    padding: 12px 10px;
+    border-radius: 16px;
+    background-color: @dark2;
+    color: @light;
+    font-weight: bold;
+    border: 1px solid alpha(@light, 0.08);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+    background-color: @pink2;
+    border-color: @lightOP;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked {
+    background-color: @purple;
+    color: @onAccent;
+    border-color: @purple;
+}
+
+/* Thick Android-style Volume Slider + Per-App mixer */
+.widget-volume {
+    background-color: @darkOP2;
+    padding: 10px 14px;
+    margin: 0 0 10px 0;
+    border-radius: 20px;
+    border: 1px solid alpha(@light, 0.08);
+    color: @light;
+}
+
+.widget-volume > box > label {
+    font-size: 18px;
+    margin-right: 10px;
+    color: @purple;
+}
+
+.widget-volume > box > button {
+    background-color: @dark2;
+    color: @light;
+    border-radius: 12px;
+    padding: 6px 10px;
+    margin-left: 8px;
+}
+
+.widget-volume > box > scale trough {
+    background-color: @dark2;
+    border-radius: 999px;
+    min-height: 22px;
+}
+
+.widget-volume > box > scale highlight {
+    background-color: @purple;
+    border-radius: 999px;
+}
+
+.widget-volume > box > scale slider {
+    background-color: @onAccent;
+    border-radius: 999px;
+    min-width: 16px;
+    min-height: 16px;
+}
+
+.per-app-volume {
+    background-color: @dark;
+    padding: 8px 10px;
+    margin-top: 8px;
+    border-radius: 14px;
+}
+
+/* MPRIS media card */
+.widget-mpris {
+    background-color: @darkOP2;
+    border-radius: 20px;
+    border: 1px solid alpha(@light, 0.08);
+    margin: 0 0 10px 0;
+    padding: 6px;
+}
+
+/* DND Pill */
+.widget-dnd {
+    background-color: @darkOP2;
+    padding: 10px 14px;
+    margin: 0 0 10px 0;
+    border-radius: 18px;
+    border: 1px solid alpha(@light, 0.08);
+    color: @light;
+    font-weight: bold;
+}
+
+.widget-dnd > switch {
+    border-radius: 999px;
+    background-color: @dark2;
+    min-width: 44px;
+    min-height: 24px;
+}
+
+.widget-dnd > switch:checked {
+    background-color: @purple;
+}
+
+.widget-dnd > switch slider {
+    background-color: @light;
+    border-radius: 999px;
+    min-width: 18px;
+    min-height: 18px;
+    margin: 3px;
+}
+
+.widget-dnd > switch:checked slider {
+    background-color: @onAccent;
+}
+
+/* Inhibitors */
+.widget-inhibitors {
+    background-color: @darkOP2;
+    padding: 8px 14px;
+    margin: 0 0 10px 0;
+    border-radius: 16px;
+    border: 1px solid alpha(@light, 0.08);
+    color: @light2;
+}
+
+.widget-inhibitors > button {
+    background-color: @dark2;
+    color: @light;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+/* Notifications header */
+.widget-title {
+    margin: 4px 6px 8px 6px;
+}
+
+.widget-title > label {
+    font-size: 14px;
+    font-weight: bold;
+    color: @light2;
+}
+
+.widget-title > button {
+    background-color: @dark2;
+    color: @light;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.widget-title > button:hover {
+    background-color: @purple;
+    color: @onAccent;
+}
+
+/* Notification cards (popup + inside control center) */
+.notification-background {
+    background-color: @darkOP;
+    border: 2px solid @lightOP;
+    border-radius: 20px;
+    margin: 6px;
+    padding: 6px;
+}
+
+.control-center .notification-background {
+    background-color: @dark2;
+    border: 1px solid alpha(@light, 0.08);
+    margin: 4px 2px;
+}
+
+.notification {
+    padding: 6px;
+}
+
+.notification image {
+    margin-right: 12px;
+    border-radius: 12px;
+    -gtk-icon-size: 4rem;
+}
+
+.notification-content .summary {
+    color: @light;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.notification-content .time {
+    color: @light2;
+    font-size: 11px;
+}
+
+.notification-content .body {
+    color: @light2;
+    margin-top: 2px;
+}
+
+.notification-background .close-button {
+    background-color: @darkOP2;
+    color: @light;
+    border-radius: 999px;
+    padding: 4px 7px;
+    margin: 4px;
+}
+
+.notification-background .close-button:hover {
+    background-color: @red;
+    color: @onAccent;
+}
+
+.notification .notification-action {
+    background-color: @dark2;
+    color: @light;
+    border-radius: 12px;
+    padding: 7px 12px;
+    margin: 6px 4px 2px 4px;
+}
+
+.notification .notification-action:hover {
+    background-color: @purple;
+    color: @onAccent;
+}
+
+.notification.critical {
+    border: 2px solid @red;
+}
+
+/* Custom Android-style Sliders (Parlaklik & Saydamlik) */
+.widget-slider {
+    background-color: @darkOP2;
+    padding: 10px 14px;
+    margin: 0 0 10px 0;
+    border-radius: 20px;
+    border: 1px solid alpha(@light, 0.08);
+    color: @light;
+}
+
+.widget-slider > label {
+    font-size: 18px;
+    margin-right: 10px;
+    color: @purple;
+}
+
+.widget-slider > scale trough {
+    background-color: @dark2;
+    border-radius: 999px;
+    min-height: 22px;
+}
+
+.widget-slider > scale highlight {
+    background-color: @purple;
+    border-radius: 999px;
+}
+
+.widget-slider > scale slider {
+    background-color: @onAccent;
+    border-radius: 999px;
+    min-width: 16px;
+    min-height: 16px;
+}

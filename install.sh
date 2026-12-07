@@ -126,7 +126,7 @@ cargo build --release
 popd >/dev/null
 
 echo "=== [4/5] Yapılandırma dosyaları yerleştiriliyor ==="
-cp -a "$SCRIPT_DIR/configs/.config/." "$HOME/.config/"
+cp -a "$SCRIPT_DIR/configs/." "$HOME/.config/"
 install -Dm755 "$BUILD_DIR/hypr-tools/target/release/hypr-tools" "$HOME/.config/hypr/hypr-tools"
 
 # Replace hardcoded /home/hacker_su with current $HOME for portability

@@ -1,0 +1,69 @@
+[config]
+
+[templates.waybar]
+input_path = "~/.config/matugen/templates/waybar.css"
+output_path = "~/.config/waybar/renk.css"
+
+[templates.swaync]
+input_path = "~/.config/matugen/templates/swaync-colors.css"
+output_path = "~/.config/swaync/colors.css"
+
+[templates.dunst]
+input_path = "~/.config/matugen/templates/dunstrc"
+output_path = "~/.config/dunst/dunstrc"
+
+[templates.border]
+input_path = "~/.config/matugen/templates/hypr-border.sh"
+output_path = "~/.cache/hypr-border.sh"
+
+[templates.hyprlock]
+input_path = "~/.config/matugen/templates/hyprlock.conf"
+output_path = "~/.config/hypr/hyprlock.conf"
+
+[templates.wofi]
+input_path = "~/.config/matugen/templates/wofi.css"
+output_path = "~/.config/wofi/style.css"
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty.conf"
+output_path = "~/.config/kitty/theme.conf"
+
+[templates.gtk3]
+input_path = "~/.config/matugen/templates/gtk3-colors.css"
+output_path = "~/.config/gtk-3.0/gtk.css"
+
+[templates.gtk4]
+input_path = "~/.config/matugen/templates/gtk-colors.css"
+output_path = "~/.config/gtk-4.0/gtk.css"
+
+[templates.qt6ct]
+input_path = "~/.config/matugen/templates/qt6ct-colors.colors"
+output_path = "~/.config/qt6ct/colors/matugen.colors"
+
+[templates.btop]
+input_path = "~/.config/matugen/templates/btop.theme"
+output_path = "~/.config/btop/themes/matugen.theme"
+
+[templates.cava]
+input_path = "~/.config/matugen/templates/cava-theme"
+output_path = "~/.config/cava/themes/matugen"
+
+[templates.fish]
+input_path = "~/.config/matugen/templates/fish-theme.fish"
+output_path = "~/.config/fish/conf.d/matugen-theme.fish"
+
+[templates.firefox_chrome]
+input_path = "~/.config/matugen/templates/firefox-userChrome.css"
+output_path = "~/.config/mozilla/firefox/645ck6xx.default-release/chrome/userChrome.css"
+
+[templates.firefox_content]
+input_path = "~/.config/matugen/templates/firefox-userContent.css"
+output_path = "~/.config/mozilla/firefox/645ck6xx.default-release/chrome/userContent.css"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi.rasi"
+output_path = "~/.config/rofi/colors.rasi"
+
+[templates.quickshell]
+input_path = "~/.config/matugen/templates/quickshell-colors.qml"
+output_path = "~/.config/quickshell/Colors.qml"

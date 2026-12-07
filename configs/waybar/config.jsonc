@@ -1,0 +1,51 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 6,
+    "margin-left": 8,
+    "margin-right": 8,
+    "spacing": 6,
+
+    "modules-left": ["clock"],
+    "modules-center": [],
+    "modules-right": ["tray", "network", "pulseaudio", "group/cpuram", "group/gpuvram", "custom/panel"],
+
+    "custom/gpu": {"exec": "bash ~/.config/waybar/gpu.sh gpu_busy_percent GPU", "return-type": "json", "interval": 2, "tooltip": false},
+    "custom/vram": {"exec": "bash ~/.config/waybar/gpu.sh mem_busy_percent VRAM", "return-type": "json", "interval": 2, "tooltip": false},
+    "group/cpuram": {"orientation": "horizontal", "modules": ["cpu", "memory"]},
+    "group/gpuvram": {"orientation": "horizontal", "modules": ["custom/gpu", "custom/vram"]},
+    "custom/panel": {
+        "format": "Panel",
+        "tooltip": false,
+        "on-click": "swaync-client -t -sw"
+    },
+    "clock": {
+        "locale": "tr_TR.UTF-8",
+        "format": "{:%H:%M}",
+        "format-alt": "{:%d %B %Y, %A}",
+        "tooltip-format": "{calendar}"
+    },
+    "cpu": {
+        "format": "CPU {usage}%", "states": {"p10":10,"p20":20,"p30":30,"p40":40,"p50":50,"p60":60,"p70":70,"p80":80,"p90":90,"p100":100},
+        "interval": 3
+    },
+    "memory": {
+        "format": "RAM {percentage}%", "states": {"p10":10,"p20":20,"p30":30,"p40":40,"p50":50,"p60":60,"p70":70,"p80":80,"p90":90,"p100":100},
+        "interval": 5
+    },
+    "network": {
+        "format-wifi": "{essid} {signalStrength}%",
+        "format-ethernet": "Ethernet",
+        "format-disconnected": "Bağlantı yok",
+        "on-click": "nm-connection-editor"
+    },
+    "pulseaudio": {
+"states": {"p10":10,"p20":20,"p30":30,"p40":40,"p50":50,"p60":60,"p70":70,"p80":80,"p90":90,"p100":100},
+        "format": "Ses {volume}%",
+        "format-muted": "Sessiz",
+        "on-click": "pavucontrol",
+        "scroll-step": 5
+    },
+
+}

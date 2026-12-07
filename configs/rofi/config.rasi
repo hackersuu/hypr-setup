@@ -1,0 +1,14 @@
+configuration {
+    modi: "drun,window,filebrowser,run";
+    show-icons: true;
+    icon-theme: "breeze-dark";
+    display-drun: "Uygulamalar";
+    display-window: "Pencereler";
+    display-filebrowser: "Dosyalar";
+    display-run: "Komut";
+    drun-display-format: "{name}";
+    kb-mode-next: "Shift+Right,Control+Tab";
+    kb-mode-previous: "Shift+Left,Control+ISO_Left_Tab";
+}
+
+@theme "~/.config/rofi/theme.rasi"
